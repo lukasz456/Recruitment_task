@@ -46,7 +46,7 @@ def add_virtual_column(df: pd.DataFrame, role: str, new_column: str) -> pd.DataF
     if first_column not in df.columns or second_column not in df.columns:
         return pd.DataFrame()
 
-    # creating of new df (with new column)
+    # creating new df (with new column)
     new_df = df.copy()
 
     for idx, value in new_df[first_column].items():
